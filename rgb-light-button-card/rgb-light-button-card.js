@@ -297,6 +297,7 @@ class RgbLightButtonCard extends HTMLElement {
       <style>
         :host {
           display: block;
+          container-type: inline-size;
         }
         ha-card {
           height: 100%;
@@ -340,6 +341,15 @@ class RgbLightButtonCard extends HTMLElement {
           white-space: nowrap;
           overflow: hidden;
           text-overflow: ellipsis;
+        }
+        @container (max-width: 360px) {
+          .card-header, .card-content {
+            padding: 12px;
+          }
+          .entity-name {
+            white-space: normal;
+            overflow-wrap: anywhere;
+          }
         }
         .entity-state {
           font-size: 12px;
@@ -419,6 +429,7 @@ class RgbLightButtonCard extends HTMLElement {
         }
         .brightness-slider {
           width: 100%;
+          min-width: 0;
           height: 44px;
           margin: 0;
           -webkit-appearance: none;
