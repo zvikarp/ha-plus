@@ -1,6 +1,6 @@
 {
   "name": "rgb-light-button-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Home Assistant custom card for controlling RGB lights with preset color buttons",
   "main": "rgb-light-button-card.js",
   "keywords": [

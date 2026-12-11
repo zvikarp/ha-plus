@@ -3,7 +3,7 @@
  * A custom Lovelace card for controlling RGB lights with preset color buttons
  * Perfect for cheap AliExpress RGB LED strips with limited color options
  * 
- * @version 1.0.0
+ * @version 1.0.1
  */
 
 const CARD_TYPE = 'rgb-light-button-card';
